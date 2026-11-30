@@ -1,0 +1,1 @@
+Paste in sections from class template

@@ -1,9 +1,6 @@
 # Design
 
 ## User Stories & Acceptance
-# User Stories
-
-## Requirements
 ### 2.1 User Stories: MoSCoW
 Overview of user stories in this project, labelled according to the MoSCoW framework:
 - M: Must have for the MVP. 
@@ -54,13 +51,10 @@ These criteria describe the intended experience. In the Figma prototype, predefi
 - **Data and privacy**: All names, courses, materials, deadlines, and grades in the prototype are fictional. Publicly shared research insights are anonymized, and testing avoids sensitive academic or personal information.
 
 ## Architecture & Components
-# 4. Information Architecture & Data
-
 ## 4.1 Sitemap / Navigation
 <img width="1200" height="1400" alt="image" src="https://github.com/user-attachments/assets/350d1771-9977-4130-8440-c50bb1be8160" />
 
 ## Data & Content
-## 4.2 Content / Data Model
 | Entity             | Key Fields                                                                                                                                                                                       | Notes                                                                                                                                                                                                                                 |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | User               | id, name, email                                                                                                                                                                                  | Signs in through Passport York. A person can be a student in one course and a professor in another, so role lives on Enrollment                                                                                                       |

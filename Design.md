@@ -1,7 +1,6 @@
 # Design
 
 ## User Stories & Acceptance
-### User Stories: MoSCoW
 Overview of user stories in this project, labelled according to the MoSCoW framework:
 - M: Must have for the MVP. 
 - S: Should have if capacity permits. 

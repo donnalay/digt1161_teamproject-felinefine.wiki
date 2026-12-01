@@ -1,7 +1,7 @@
 # Design
 
 ## User Stories & Acceptance
-### 2.1 User Stories: MoSCoW
+### User Stories: MoSCoW
 Overview of user stories in this project, labelled according to the MoSCoW framework:
 - M: Must have for the MVP. 
 - S: Should have if capacity permits. 
@@ -19,7 +19,7 @@ Overview of user stories in this project, labelled according to the MoSCoW frame
 | US-07    | Student              | To see my current grade and each released assessment’s contribution                | I can understand my academic progress                                  | S        |
 | US-08    | Professor            | To reorganize content within a module                                              | I can adjust the learning sequence as the course develops              | S        |
 
-### 2.2 Acceptance Criteria: Given/When/Then
+### Acceptance Criteria: Given/When/Then
 These criteria describe the intended experience. In the Figma prototype, predefined screens and sample data demonstrate outcomes; they do not establish that backend operations work.
 
 | ID      | Story | Acceptance criterion                                                                                                                                                                            |
@@ -42,8 +42,9 @@ These criteria describe the intended experience. In the Figma prototype, predefi
 | AC-07.1 | US-07 | Given I open a course’s Grades section, when released grades are present, then I see a sample current grade based on graded work released so far and each assessment’s contribution.            |
 | AC-07.2 | US-07 | Given the prototype demonstrates a newly released grade, when I open the corresponding updated grade screen, then the assessment and overall grade are consistent with the sample grading data. |
 | AC-08.1 | US-08 | Given a module contains multiple items, when I use a reorder control, then I can change their sequence.                                                                                         |
-| AC-08.2 | US-08 | Given I save a revised sequence, when I preview the module as a student, then the same sequence appears.                                                                                        |
-### 2.3 Assumptions & Constraints
+| AC-08.2 | US-08 | Given I save a revised sequence, when I preview the module as a student, then the same sequence appears.                                                                                     |
+
+### Assumptions & Constraints
 - **Deliverable and technical limits**: Figma is the primary design and prototyping tool. Interactions use linked frames, components, overlays, and sample states. No backend or production integration is planned.
 - **Time and capacity**: Three team members work over 26 weeks, with reduced capacity around midterms and exams. Work is organized into two-week sprints.
 - **Skills**: The project focuses on UX/UI design and interactive prototyping. The team must confirm its capacity before committing to optional interactions or additional screens.
@@ -51,7 +52,6 @@ These criteria describe the intended experience. In the Figma prototype, predefi
 - **Data and privacy**: All names, courses, materials, deadlines, and grades in the prototype are fictional. Publicly shared research insights are anonymized, and testing avoids sensitive academic or personal information.
 
 ## Architecture & Components
-## 4.1 Sitemap / Navigation
 <img width="1200" height="1400" alt="image" src="https://github.com/user-attachments/assets/350d1771-9977-4130-8440-c50bb1be8160" />
 
 ## Data & Content

@@ -64,7 +64,7 @@ These criteria describe the intended experience. In the Figma prototype, predefi
 | Notification       | Id, userId, type (new grade, new content, due soon), refId, createdAt, readAt                                                                                                                    | Drives the bell and the "New grade released" notice                                                                                                                                                                                   |
 | Competency (later) | id, courseId, name, description; CompetencyScore: userId, competencyId, level                                                                                                                    | Roadmap only. Would appear under Grades                                                                                                                                                                                               
 
-## Risks and Constraints
+## Risks & Constraints
 Since we are prototyping the eClass experience over about 26 weeks rather than building a working app, the constraints and risks below focus on our time, team capacity, access to users for testing, and how clearly the prototype shows the redesigned experience.
 
 ### Constraints

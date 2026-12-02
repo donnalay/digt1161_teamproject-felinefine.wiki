@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Design]]
-  - [Design Proposal](./Design#eclass-experience-redesign-design-proposal)
+  - [Proposal Overview](./Design#eclass-experience-redesign-design-proposal)
   - [Product Definition](./Design#1-product-definition)
   - [Requirements](./Design#2-requirements)
   - [Interface Design](./Design#3-interface-design)

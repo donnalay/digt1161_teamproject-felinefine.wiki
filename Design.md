@@ -44,7 +44,7 @@ These criteria describe the intended experience. In the Figma prototype, predefi
 | AC-08.2 | US-08 | Given I save a revised sequence, when I preview the module as a student, then the same sequence appears.                                                                                     |
 
 ## Architecture & Components
-<img width="1200" height="1400" alt="image" src="https://github.com/user-attachments/assets/350d1771-9977-4130-8440-c50bb1be8160" />
+<img alt="image" src="https://github.com/user-attachments/assets/350d1771-9977-4130-8440-c50bb1be8160" />
 
 ## Data & Content
 | Entity             | Key Fields                                                                                                                                                                                       | Notes                                                                                                                                                                                                                                 |

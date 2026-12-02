@@ -1,5 +1,47 @@
 # Design
 
+## 1. Product Definition
+### 1.1 Problem Statement
+York University professors struggle to set up, organize, and release course content in eClass because common tasks require navigating several menus and remembering confusing workflows. Content availability problems can interrupt class, delay students’ access to learning materials, and create additional coordination work. Students also struggle to find resources because course layouts vary and important links can be overlooked.
+
+How might we simplify course content management for professors while giving students a consistent, predictable way to find materials, check deadlines, and understand their progress?
+
+### 1.2 Users & Context
+* Primary users: York University professors who create, organize, update, and release course materials.
+* Secondary users: York University students who access materials, activities, deadlines, and grades.
+* Top three user needs:
+* Add and organize related course content through a clear workflow with fewer navigation steps.
+* Control content availability and confirm what students can access before class.
+* Find learning materials and upcoming deadlines in consistent, prominent locations.
+* Devices: Professors configure courses through a laptop browser. Students access courses through laptop and mobile browsers.
+* Connectivity: The proposed experience should be usable over university Wi-Fi. Prototype testing requires access to Figma and a suitable internet connection.
+* Accessibility: Designs should support keyboard navigation, readable contrast, descriptive labels, visible focus, and cues that do not rely on colour alone. Accessibility behaviours that cannot be demonstrated in Figma will be documented for implementation.
+### 1.3 Value Proposition
+* This redesign helps York University professors prepare course materials with less effort and gives students a more predictable learning experience. 
+* An obvious “Add module” action, a consistent content creation flow, and clear availability controls reduce the effort required to organize and release materials. 
+* Related lectures, documents, links, quizzes, and assignments appear together within topic-based modules, while prominent deadlines and clear navigation help students find what they need. 
+* The project delivers a high-fidelity, interactive Figma prototype with professor and student views so these improvements can be evaluated before investing in a working application.
+### 1.4 Goals & Non-Goals
+**Goals: MVP scope**
+* Demonstrate an end-to-end professor workflow: create a module, add content, set availability, and preview the student experience.
+* Group related materials and activities within a consistent module layout.
+* Provide platform-level navigation between the dashboard and courses.
+* Clearly distinguish navigation links from action buttons and make lecture resources prominent.
+* Show upcoming activities in due-date order, including course names and links to their details.
+* Demonstrate a student grade overview using fictional graded assessments.
+* Test the prototype with three participants and use findings to refine the design.
+
+**Non-goals outside the MVP**
+* Building or deploying a production LMS or a fully functional web application.
+* Implementing authentication, a database, real file storage, real submissions, or live grade calculations.
+* Integrating with York University systems or third-party learning platforms such as PrairieLearn.
+* Implementing competency-based rubrics and progress tracking, cross-course search, or synchronization across course sections. These remain future areas.
+* Sending real email, notifications, or deadline reminders.
+* Replacing professors’ ownership of their teaching content or instructional approach.
+
+
+
+
 ## User Stories & Acceptance
 Overview of user stories in this project, labelled according to the MoSCoW framework:
 - M: Must have for the MVP. 

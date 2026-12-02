@@ -10,4 +10,3 @@
   - [System Overview](./Design#7-system-overview--lightweight)
   - [Github Workflow](./Design#8-github-workflow--course-conventions)
   - [Accessibility & Inclusion](./Design#9-testing-plan)
-- [[Proposal]]
